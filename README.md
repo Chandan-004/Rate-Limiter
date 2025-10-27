@@ -46,24 +46,7 @@ This project is a great way to learn Low-Level Design (LLD) with C++ because it 
 ---
 
 ## Project Structure
-
-
-RateLimiter/
-├── Algorithms/
-│ ├── IRateLimiter.hpp
-│ ├── TokenBucketStrategy.hpp
-│ ├── FixedWindowStrategy.hpp
-│ └── SlidingWindowLogStrategy.hpp
-├── Controller/
-│ └── RateLimiterController.hpp
-├── Factory/
-│ └── RateLimiterFactory.hpp
-├── Enums/
-│ └── RateLimiterType.hpp
-├── Assets/
-│   └── uml_diagram.jpg             
-├── main.cpp
-└── README.md
+The complete project structure is available in [PROJECT_STRUCTURE](./Assets/projStructure.txt).
 
 ---
 
